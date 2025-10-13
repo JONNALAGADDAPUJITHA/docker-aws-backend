@@ -18,7 +18,7 @@ import java.util.UUID;
 
 @RestController
 @RequestMapping("/api/products")
-@CrossOrigin(origins = "http://44.205.110.77 :80")
+@CrossOrigin(origins = "http://ec2-13-222-163-165")
 public class ProductController {
 
     private final ProductRepository productRepository;
